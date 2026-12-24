@@ -35,7 +35,7 @@ Strateginya hemat: netral dingin ditambah satu aksen yang punya arti.
 | `--stop` | Tidak boleh diberikan, input salah, tanda "Risiko tinggi" |
 | `--care` | Peringatan, usia/berat belum diisi, belum terverifikasi |
 
-Tema gelap mengikuti sistem. Semua teks minimal 4,5:1 di kedua tema. Makna warna selalu disertai teks atau ikon.
+Terang sebagai bawaan; tema gelap dipilih lewat tombol di kepala halaman, diingat per perangkat, dan tidak mengikuti sistem. Semua teks minimal 4,5:1 di kedua tema. Makna warna selalu disertai teks atau ikon.
 
 ## Tipografi
 

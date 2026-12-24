@@ -189,6 +189,21 @@
   }
   function clearSearch() { $('q').value = ''; setQuery(''); $('q').focus(); }
 
+  /* ── Tema: terang sebagai bawaan, diingat per perangkat, tidak mengikuti sistem ── */
+  function setTheme(dark) {
+    const root = document.documentElement;
+    if (dark) root.dataset.theme = 'dark'; else delete root.dataset.theme;
+    document.querySelector('meta[name="theme-color"]').content = dark ? '#12151c' : '#ffffff';
+    $('theme').querySelector('use').setAttribute('href', dark ? '#i-sun' : '#i-moon');
+    $('theme').querySelector('span').textContent = dark ? 'Mode terang' : 'Mode gelap';
+  }
+  const isDark = () => document.documentElement.dataset.theme === 'dark';
+  setTheme(isDark());
+  $('theme').addEventListener('click', () => {
+    setTheme(!isDark());
+    try { localStorage.setItem('kidose_theme', isDark() ? 'dark' : 'light'); } catch { /* mode privat */ }
+  });
+
   /* ── Pasang ── */
   let started = false;
   function start() {

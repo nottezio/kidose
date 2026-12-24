@@ -45,4 +45,4 @@ Rincian audit dosis dan daftar sumber: `docs/DOSE-AUDIT.md`. Tidak ada uji pemak
 
 ## Accessibility
 
-WCAG 2.1 AA. Target sentuh minimal 44 px, bisa dipakai penuh dengan keyboard, informasi tidak hanya dibedakan lewat warna, menghormati `prefers-reduced-motion` dan `prefers-color-scheme`.
+WCAG 2.1 AA. Target sentuh minimal 44 px, bisa dipakai penuh dengan keyboard, informasi tidak hanya dibedakan lewat warna, menghormati `prefers-reduced-motion`. Tema terang/gelap dipilih manual.
